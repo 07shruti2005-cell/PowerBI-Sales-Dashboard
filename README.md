@@ -25,4 +25,5 @@ This Power BI dashboard analyzes BlinkIT grocery sales data to provide insights 
 - BlinkIT Grocery Data.xlsx
 
 ## Dashboard Preview
-(Add dashboard screenshot here)
+(<img width="1902" height="987" alt="Screenshot 2026-06-21 235628" src="https://github.com/user-attachments/assets/fd890fc2-abec-4583-8b1b-8b287021be51" />
+)
